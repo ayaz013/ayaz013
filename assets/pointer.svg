@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="40" viewBox="0 0 150 40" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+  <text x="4" y="25" font-size="14" font-weight="700" fill="#58a6ff">let's connect</text>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;10 0;0 0" dur="1s" repeatCount="indefinite"/>
+    <path d="M108 13 H126 V7 L140 20 L126 33 V27 H108 Z" fill="#58a6ff"/>
+  </g>
+</svg>
