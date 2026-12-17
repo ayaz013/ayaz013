@@ -52,13 +52,6 @@ I build and run payment and integration platforms for the hospitality industry. 
 | ☁️ Cloud | Serverless and event-driven AWS (Lambda, SQS, DynamoDB) |
 | 👥 Leadership | Mentoring, code review culture, CI/CD, Agile delivery |
 
-### GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayaz013&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ayaz013&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
-</p>
-
 ---
 
 <p align="center"><i>Open to Engineering Lead roles in payments, integrations and cloud platforms. Let's connect on <a href="https://www.linkedin.com/in/ayazuddinshaikh13">LinkedIn</a>.</i></p>
