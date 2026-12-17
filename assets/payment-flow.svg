@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1b2333" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="53%" cy="47%" r="45%">
+      <stop offset="0" stop-color="#1f6feb" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#1f6feb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hub" cx="50%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="0.6" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0b1f5c"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="600" rx="18"/></clipPath>
+    <path id="pMain" d="M250 280 H555"/>
+    <path id="pS" d="M725 280 C 820 280, 840 152, 930 152"/>
+    <path id="pP" d="M725 280 H930"/>
+    <path id="pR" d="M725 280 C 820 280, 840 412, 930 412"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="600" fill="#0d1117"/>
+    <rect width="1200" height="600" fill="url(#grid)"/>
+    <rect width="1200" height="600" fill="url(#glow)"/>
+
+    <g font-size="13" font-weight="600" letter-spacing="1.5">
+      <circle cx="34" cy="30" r="6" fill="#3fb950">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="48" y="35" fill="#8b949e">LIVE · PAY HUB TRANSACTION FLOW</text>
+      <text x="1166" y="35" fill="#8b949e" text-anchor="end">MULTI-GATEWAY · PCI-DSS · AWS</text>
+    </g>
+
+    <g stroke="#30363d" stroke-width="1.5" stroke-dasharray="4 6" fill="none">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2s" repeatCount="indefinite"/>
+      <path d="M640 280 L390 85"/><path d="M640 280 L560 75"/><path d="M640 280 L740 85"/>
+      <path d="M640 280 L430 505"/><path d="M640 280 L580 520"/><path d="M640 280 L720 505"/>
+      <path d="M640 280 L850 520"/><path d="M640 280 L130 470"/><path d="M640 280 L135 110"/>
+    </g>
+
+    <g fill="none" stroke-width="3" stroke-linecap="round">
+      <use href="#pMain" stroke="#30363d"/>
+      <use href="#pS" stroke="#30363d"/>
+      <use href="#pP" stroke="#30363d"/>
+      <use href="#pR" stroke="#30363d"/>
+    </g>
+    <g fill="none" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 14">
+      <animate attributeName="stroke-dashoffset" from="48" to="0" dur="1s" repeatCount="indefinite"/>
+      <use href="#pMain" stroke="#58a6ff" stroke-opacity="0.55"/>
+      <use href="#pS" stroke="#635bff" stroke-opacity="0.55"/>
+      <use href="#pP" stroke="#009cde" stroke-opacity="0.55"/>
+      <use href="#pR" stroke="#3395ff" stroke-opacity="0.55"/>
+    </g>
+
+    <g fill="#58a6ff" opacity="0.6">
+      <circle r="3"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#pMain"/></animateMotion></circle>
+      <circle r="3"><animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite"><mpath href="#pMain"/></animateMotion></circle>
+      <circle r="3" fill="#a5a1ff"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#pS"/></animateMotion></circle>
+      <circle r="3" fill="#7fd3ff"><animateMotion dur="2.3s" begin="0.7s" repeatCount="indefinite"><mpath href="#pP"/></animateMotion></circle>
+      <circle r="3" fill="#8cc4ff"><animateMotion dur="2.8s" begin="1.3s" repeatCount="indefinite"><mpath href="#pR"/></animateMotion></circle>
+    </g>
+
+    <g filter="url(#soft)">
+      <circle r="8" fill="#ffd33d" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.279;0.28;0.44;0.45;1" dur="6s" repeatCount="indefinite"/>
+        <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.28;0.45;1" calcMode="linear"><mpath href="#pMain"/></animateMotion>
+      </circle>
+      <circle r="7" fill="#a5a1ff" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.469;0.47;0.6;0.61;1" dur="6s" repeatCount="indefinite"/>
+        <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.47;0.61;1" calcMode="linear"><mpath href="#pS"/></animateMotion>
+      </circle>
+      <circle r="7" fill="#7fd3ff" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.509;0.51;0.63;0.64;1" dur="6s" repeatCount="indefinite"/>
+        <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.51;0.64;1" calcMode="linear"><mpath href="#pP"/></animateMotion>
+      </circle>
+      <circle r="7" fill="#8cc4ff" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.549;0.55;0.67;0.68;1" dur="6s" repeatCount="indefinite"/>
+        <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.55;0.68;1" calcMode="linear"><mpath href="#pR"/></animateMotion>
+      </circle>
+      <circle r="7" fill="#3fb950" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.699;0.7;0.8;0.81;1" dur="6s" repeatCount="indefinite"/>
+        <animateMotion dur="6s" repeatCount="indefinite" keyPoints="1;1;0;0" keyTimes="0;0.7;0.81;1" calcMode="linear"><mpath href="#pP"/></animateMotion>
+      </circle>
+      <circle r="8" fill="#3fb950" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.819;0.82;0.92;0.93;1" dur="6s" repeatCount="indefinite"/>
+        <animateMotion dur="6s" repeatCount="indefinite" keyPoints="1;1;0;0" keyTimes="0;0.82;0.93;1" calcMode="linear"><mpath href="#pMain"/></animateMotion>
+      </circle>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5s" repeatCount="indefinite"/>
+      <rect x="70" y="200" width="180" height="160" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+      <text x="160" y="226" fill="#8b949e" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">CUSTOMER</text>
+      <rect x="100" y="240" width="120" height="58" rx="8" fill="url(#card)"/>
+      <rect x="100" y="252" width="120" height="10" fill="#0d1117" opacity="0.5"/>
+      <rect x="112" y="272" width="22" height="16" rx="3" fill="#ffd33d" opacity="0.9"/>
+      <text x="208" y="290" fill="#fff" font-size="10" text-anchor="end" opacity="0.85">•••• 4242</text>
+      <rect x="100" y="310" width="120" height="34" rx="17" fill="#238636">
+        <animate attributeName="fill" values="#238636;#238636;#2ea043;#238636;#238636" keyTimes="0;0.26;0.28;0.34;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="160" y="332" fill="#fff" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">PAY NOW</text>
+      <circle cx="160" cy="327" r="0" fill="none" stroke="#3fb950" stroke-width="3" opacity="0">
+        <animate attributeName="r" values="0;0;40;40" keyTimes="0;0.27;0.4;1" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.269;0.27;0.4;1" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.92;0.93;0.99;1" dur="6s" repeatCount="indefinite"/>
+        <rect x="100" y="310" width="120" height="34" rx="17" fill="#3fb950"/>
+        <text x="160" y="332" fill="#fff" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">✓ PAID</text>
+      </g>
+    </g>
+
+    <g>
+      <rect x="330" y="238" width="170" height="84" rx="14" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.6" stroke-width="1.5"/>
+      <text x="415" y="272" fill="#e6edf3" font-size="17" font-weight="700" text-anchor="middle">REST API</text>
+      <text x="415" y="295" fill="#8b949e" font-size="12" text-anchor="middle">OpenAPI · Webhooks</text>
+      <rect x="330" y="238" width="170" height="84" rx="14" fill="none" stroke="#58a6ff" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.34;0.36;0.42;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <g>
+      <circle cx="640" cy="280" r="85" fill="none" stroke="#58a6ff" stroke-width="2">
+        <animate attributeName="r" values="85;135" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="640" cy="280" r="105" fill="none" stroke="#58a6ff" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 10">
+        <animateTransform attributeName="transform" type="rotate" from="0 640 280" to="360 640 280" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="640" cy="280" r="96" fill="none" stroke="#a5a1ff" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="2 8">
+        <animateTransform attributeName="transform" type="rotate" from="360 640 280" to="0 640 280" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="640" cy="280" r="85" fill="url(#hub)" stroke="#79c0ff" stroke-width="2"/>
+      <circle cx="640" cy="280" r="85" fill="#ffffff" opacity="0">
+        <animate attributeName="opacity" values="0;0;0.25;0;0" keyTimes="0;0.44;0.46;0.52;1" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="640" y="272" fill="#ffffff" font-size="26" font-weight="800" text-anchor="middle" letter-spacing="2">PAY HUB</text>
+      <text x="640" y="296" fill="#c9d1ff" font-size="12" text-anchor="middle" letter-spacing="1.5">SMART ROUTING</text>
+      <text x="640" y="316" fill="#c9d1ff" font-size="11" text-anchor="middle" opacity="0.8">tokenise · route · reconcile</text>
+    </g>
+
+    <g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4s" repeatCount="indefinite"/>
+        <rect x="930" y="120" width="215" height="64" rx="14" fill="#161b22" stroke="#635bff" stroke-width="1.5"/>
+        <text x="955" y="158" fill="#a5a1ff" font-size="22" font-weight="800">stripe</text>
+        <text x="1130" y="148" fill="#3fb950" font-size="11" font-weight="700" text-anchor="end">● 200 OK</text>
+        <text x="1130" y="166" fill="#8b949e" font-size="11" text-anchor="end">cards · wallets</text>
+        <rect x="930" y="120" width="215" height="64" rx="14" fill="none" stroke="#a5a1ff" stroke-width="3" opacity="0">
+          <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6;0.62;0.7;1" dur="6s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0" dur="4.6s" repeatCount="indefinite"/>
+        <rect x="930" y="248" width="215" height="64" rx="14" fill="#161b22" stroke="#009cde" stroke-width="1.5"/>
+        <text x="955" y="287" font-size="22" font-weight="800" font-style="italic"><tspan fill="#2c6bd6">Pay</tspan><tspan fill="#009cde">Pal</tspan></text>
+        <text x="1130" y="276" fill="#3fb950" font-size="11" font-weight="700" text-anchor="end">● 200 OK</text>
+        <text x="1130" y="294" fill="#8b949e" font-size="11" text-anchor="end">global</text>
+        <rect x="930" y="248" width="215" height="64" rx="14" fill="none" stroke="#7fd3ff" stroke-width="3" opacity="0">
+          <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.63;0.65;0.73;1" dur="6s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5.2s" repeatCount="indefinite"/>
+        <rect x="930" y="380" width="215" height="64" rx="14" fill="#161b22" stroke="#3395ff" stroke-width="1.5"/>
+        <text x="955" y="418" fill="#5aa9ff" font-size="21" font-weight="800">Razorpay</text>
+        <text x="1130" y="408" fill="#3fb950" font-size="11" font-weight="700" text-anchor="end">● 200 OK</text>
+        <text x="1130" y="426" fill="#8b949e" font-size="11" text-anchor="end">UPI · India</text>
+        <rect x="930" y="380" width="215" height="64" rx="14" fill="none" stroke="#8cc4ff" stroke-width="3" opacity="0">
+          <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.67;0.69;0.77;1" dur="6s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <text x="1037" y="478" fill="#8b949e" font-size="12" text-anchor="middle">+ more gateways</text>
+    </g>
+
+    <g font-size="13" font-weight="700">
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="3.6s" repeatCount="indefinite"/>
+        <rect x="340" y="68" width="100" height="32" rx="16" fill="#1c1408" stroke="#ff9900"/><text x="390" y="89" fill="#ff9900" text-anchor="middle">λ Lambda</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="4.2s" repeatCount="indefinite"/>
+        <rect x="520" y="58" width="80" height="32" rx="16" fill="#1f0d16" stroke="#ff4f8b"/><text x="560" y="79" fill="#ff7aa8" text-anchor="middle">SQS</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.9s" repeatCount="indefinite"/>
+        <rect x="680" y="68" width="120" height="32" rx="16" fill="#0f1230" stroke="#6b7bff"/><text x="740" y="89" fill="#9aa5ff" text-anchor="middle">DynamoDB</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 7;0 0" dur="4.4s" repeatCount="indefinite"/>
+        <rect x="80" y="94" width="110" height="32" rx="16" fill="#160f2a" stroke="#8c4fff"/><text x="135" y="115" fill="#b48cff" text-anchor="middle">Route 53</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" repeatCount="indefinite"/>
+        <rect x="395" y="489" width="70" height="32" rx="16" fill="#0e1a0b" stroke="#569a31"/><text x="430" y="510" fill="#7cc35a" text-anchor="middle">S3</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 9;0 0" dur="3.7s" repeatCount="indefinite"/>
+        <rect x="540" y="504" width="80" height="32" rx="16" fill="#1c1408" stroke="#ff9900"/><text x="580" y="525" fill="#ff9900" text-anchor="middle">EC2</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="4.8s" repeatCount="indefinite"/>
+        <rect x="680" y="489" width="80" height="32" rx="16" fill="#0d1530" stroke="#527fff"/><text x="720" y="510" fill="#7ea0ff" text-anchor="middle">RDS</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="4.1s" repeatCount="indefinite"/>
+        <rect x="805" y="504" width="90" height="32" rx="16" fill="#220c0b" stroke="#dc382d"/><text x="850" y="525" fill="#ff6b61" text-anchor="middle">Redis</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4.5s" repeatCount="indefinite"/>
+        <rect x="70" y="454" width="120" height="32" rx="16" fill="#0d1b12" stroke="#3fb950"/><text x="130" y="475" fill="#56d364" text-anchor="middle">CloudWatch</text></g>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="430 560;430 560;160 327;160 327;160 327;430 560" keyTimes="0;0.08;0.25;0.27;0.4;1" dur="6s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1;1;0.82;1;1" keyTimes="0;0.26;0.27;0.29;1" dur="6s" repeatCount="indefinite"/>
+        <path d="M0 0 L0 26 L7 19 L12 30 L17 28 L12 17 L22 17 Z" fill="#ffffff" stroke="#0d1117" stroke-width="2" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <rect x="0" y="556" width="1200" height="44" fill="#010409" opacity="0.85"/>
+    <line x1="0" y1="556" x2="1200" y2="556" stroke="#30363d"/>
+    <text y="583" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#8b949e">
+      <animate attributeName="x" from="1200" to="-1500" dur="28s" repeatCount="indefinite"/>
+      <tspan fill="#3fb950">● CAPTURED</tspan> INR 2,499 via Razorpay UPI · 182ms   <tspan fill="#3fb950">● AUTHORISED</tspan> USD 120.00 via Stripe · 3DS ok   <tspan fill="#d29922">● RETRY</tspan> PayPal timeout → re-routed to Stripe   <tspan fill="#3fb950">● REFUNDED</tspan> EUR 45.00 via PayPal   <tspan fill="#58a6ff">● WEBHOOK</tspan> booking.confirmed → PMS   <tspan fill="#3fb950">● SETTLED</tspan> batch reconciled in Athena
+    </text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="598.5" rx="18" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
